@@ -13,7 +13,7 @@ A mini compiler project developed in C to understand the internal working of a c
 
 ## Testing
 
-The `testcases/` directory contains sample C programs used to test the current lexer and parser, including valid and invalid syntax cases.
+The `tests/` directory contains sample C programs used to test the current lexer and parser, including valid and invalid syntax cases.
 
 ## Planned Development
 
